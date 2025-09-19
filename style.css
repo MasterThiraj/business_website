@@ -1,0 +1,302 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Montserrat", sans-serif;
+    background: white;
+    display: grid;
+}
+header section{
+    background-image: url('images/Source_images/background.jpg');
+    background-size: cover;
+    color: white;
+    width: 100%;
+    height: 100vh;
+    margin-bottom: 70px;
+}
+header section nav{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+header section nav .logo{
+    margin-left: 100PX;
+    width: 45%;
+}
+header section nav .nav-btns{
+    width: 55%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 100px;
+}
+header section nav .logo h2{
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+header section nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 200;
+    font-size: 17px;
+}
+header section nav a:hover{
+    color: #33c5d2;
+}
+header section .content{
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    padding-top: 10%;
+}
+header section .content h1{
+    font-size: 45px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+header section .content p{
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 50px;
+}
+header section .content a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    background: #33c5d2;
+    padding: 15px 25px;
+}
+header section .content a img{
+    width: 30px;
+    height: 25px;
+    margin:0px 0px 9px 0px;
+    vertical-align: middle;
+}
+main .features .content{
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 70px;
+}
+main .features .content h2{
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+main .features .content p{
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #8c8b8b;
+}
+main .features .content span h2{
+    margin: 0px;
+    color: #33c5d2;
+}
+main .features-grid{
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 280px 280px;
+    gap: 50px;
+    margin-bottom: 70px;
+}
+main .features-grid .item{
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border: 2px solid #c1c0c0;
+    margin-bottom: 10px;
+}
+main .features-grid .item img{
+    margin-bottom: 20px;
+}
+main .features-grid .item h3{
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+main .features-grid .item p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #8c8b8b;
+}
+main .ad-grid{
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 670px 670px;
+    background-color: #33c5d2;
+}
+.ad-grid .box1 img, .ad-grid .box4 img{
+    width: 100%;
+    height: 670px;
+}
+.ad-grid .box2{
+    display: flex;
+}
+.ad-grid .box2 .logo{
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin: 0px 10px 50px 20px;
+}
+.ad-grid .box2 .content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    line-height: 1.3;
+    width: 85%;
+    margin: 45px 0px 45px 0px;
+    color: white;
+    font-size: 17px;
+}
+.ad-grid .box3{
+    display: flex;
+}
+.ad-grid .box3 .logo{
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    margin: 0px 10px 50px 20px;
+}
+.ad-grid .box3 .content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    line-height: 1.3;
+    width: 85%;
+    margin: 45px 0px 45px 0px;
+    color: white;
+    font-size: 17px;
+}
+.creative-team{
+    width: 60%;
+    text-align: center;
+    margin:90px auto 70px auto;
+}
+.creative-team .content h2{
+    font-size: 35px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.creative-team .content p{
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #8c8b8b;
+}
+.creative-team .content span h2{
+    color: #33c5d2;
+    margin-top: -10px;
+}
+.profile-grid{
+    width: 88%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 400px;
+    gap: 30px;
+    margin: 0px auto 0px auto;
+}
+.profile-grid .profile img{
+    width: 100%;
+    height: 390px;
+}
+.profile-grid .profile .logo a img{
+    width: 50px;
+    height: 50px;
+    margin: 0px 3px 0px 0px;
+}
+.profile-grid .profile .logo{
+    width: 100%;
+    padding: 0px;
+    height: 60px;
+    position: relative;
+    top: -150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .profile-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin: 0px 25px 0px 10px;
+}
+main .profile-content div{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+main .profile-content div h3{
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+main .profile-content div h4{
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    color: #33c5d2;
+}
+main .profile-content div p{
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #8c8b8b;
+}
+footer{
+    width: 100%;
+    height: 320px;
+    background: #33c5d2;
+    margin-top: 70px;
+}
+footer .footer-grid{
+    width: 90%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+footer .footer-grid div{
+    line-height: 1.8;
+    text-align: center;
+}
+footer .footer-grid div h4{
+    font-weight: 100;
+    font-size: 50px;
+    color: white;
+}
+footer .footer-grid div h3{
+    font-weight: 300;
+    font-size: 20px;
+    color: white;
+    margin-top: -10px;
+}
+footer h3{
+    height: 50px;
+    text-align: center;
+    margin: 27px auto 0px auto;
+}
